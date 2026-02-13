@@ -1,0 +1,9 @@
+[package]
+name = "cenlang-cli"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tree-sitter = "0.26"
+# Use a relative path to your grammar crate
+tree-sitter-cendl = { path = "../../grammars/tree-sitter-cendl" }

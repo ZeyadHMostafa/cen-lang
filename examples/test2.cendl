@@ -1,0 +1,3 @@
+[tag sth tag]
+[tag( sth )tag]
+[tag[tag1 value tag1]tag]

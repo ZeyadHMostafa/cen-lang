@@ -1,0 +1,32 @@
+[Document]
+
+title: "Project Phoenix Roadmap"
+author: "S. Valentine"
+version: 1.2
+
+[Section(
+    title: "Introduction"
+    content: ["
+        This document outlines the migration from legacy 
+        hardware to the new "Cloud-Native" infrastructure.
+    "]
+)Section]
+
+[(
+    [DEPRICATED] [?] used to make it easy to find depricated components 
+    Priority: "High"
+    Status: "In-Progress"
+)]
+
+
+[? 
+    Note: The byte block below represents 
+    the encrypted project signature. 
+?]
+
+
+signature: [bytes"
+    0xAF 0x32 0xCC 0x01
+"bytes]
+
+[?] End of Brief

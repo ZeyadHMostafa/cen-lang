@@ -1,0 +1,15 @@
+* text=auto eol=lf
+
+# Generated source files
+grammars/*/src/*.json linguist-generated
+grammars/*/src/parser.c linguist-generated
+grammars/*/src/tree_sitter/* linguist-generated
+
+# Rust bindings
+grammars/*/bindings/rust/* linguist-generated
+grammars/*/Cargo.toml linguist-generated
+grammars/*/Cargo.lock linguist-generated
+
+# Node.js bindings
+grammars/*/package.json linguist-generated
+grammars/*/package-lock.json linguist-generated

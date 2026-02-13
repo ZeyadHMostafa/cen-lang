@@ -1,0 +1,42 @@
+{
+  "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/config.schema.json",
+  "grammars": [
+    {
+      "name": "cendl",
+      "camelcase": "CenDL",
+      "title": "Central Description Language",
+      "scope": "source.cendl",
+      "file-types": [
+        "cendl"
+      ],
+      "highlights": "queries/highlights.scm",
+      "injection-regex": "^cendl$",
+      "class-name": "TreeSitterCendl"
+    }
+  ],
+  "metadata": {
+    "version": "0.1.0",
+    "license": "MIT",
+    "description": "A unified description language",
+    "authors": [
+      {
+        "name": " ",
+        "url": ""
+      }
+    ],
+    "links": {
+      "repository": " ",
+      "funding": ""
+    }
+  },
+  "bindings": {
+    "c": false,
+    "go": false,
+    "java": false,
+    "node": false,
+    "python": false,
+    "rust": true,
+    "swift": false,
+    "zig": false
+  }
+}

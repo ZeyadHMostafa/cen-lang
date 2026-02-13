@@ -1,0 +1,59 @@
+data
+
+key:data
+
+(data1 data2)
+
+(keyA:data1 keyB:data2 data3)
+
+[Tag]
+
+[Tag data Tag]
+
+[Tag [Tag] Tag]
+
+[Tag [Tag data Tag] Tag]
+
+[Tag(
+	data1
+	data2
+)Tag]
+
+[Tag(
+	key: data1
+	data2
+	data3
+)Tag]
+
+[(
+	data1
+	data2
+)]
+
+[!SingleSideTag(
+	data1
+	data2
+)!]
+
+number:7334
+
+"text in string format"
+
+["
+	data block with "quotes"
+"]
+
+[bytes"
+	0x05
+"bytes]
+
+[apple"
+only closed when matching identifier
+is found (doesn't close with " or "])
+"apple]
+
+[?] comment
+
+[?
+multiline comment
+?]

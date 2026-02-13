@@ -1,0 +1,25 @@
+[Config]
+
+server_name: "apollo-edge-01"
+max_connections: 5000
+timeout_ms: 150
+
+[Network(
+    ip: "192.168.1.45"
+    ports: (80 443 8080)
+    protocol: "TCP" [hex"0x11111"hex]
+)Network]
+
+[Cert"
+-----BEGIN CERTIFICATE-----
+MIIDdTCCAl2gAwIBAgILBAAAAAABFUO7sCwDQYJKoZIhvcNAQEFBQAwVzELMAkG
+A1UEBhMCVVMxHDAaBgNVBAoTE0dvb2dsZSBJbmMg...
+-----END CERTIFICATE-----
+"Cert]
+
+[!SystemOverride(
+    debug_mode: "enabled"
+    priority: 10
+)!]
+
+[? Ensure the timeout_ms does not exceed 500ms for SLA compliance ?]

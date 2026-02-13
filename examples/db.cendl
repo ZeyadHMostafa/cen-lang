@@ -1,0 +1,30 @@
+[Database]
+
+db_id: 88291
+last_updated: "2026-02-02"
+
+[Entry(
+    id: 101
+    title: "The Great Gatsby"
+    metadata: (author:"F. Scott Fitzgerald" year:1925)
+    status: "Available"
+)Entry]
+
+[Entry(
+    id: 102
+    title: "Neuromancer"
+    metadata: (author:"William Gibson" year:1984)
+    tags: (scifi cyberpunk classics)
+    status: "Loaned"
+)Entry]
+
+[Log"
+    Check-out: ID 102 
+    Date: 2026-01-28
+    User: "j_doe_99"
+"Log]
+
+[!IndexSync(
+    rebuild_on_boot: "true"
+    algorithm: "SHA-256"
+)!]

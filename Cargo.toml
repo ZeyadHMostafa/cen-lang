@@ -1,0 +1,6 @@
+[workspace]
+members = [
+    "grammars/tree-sitter-cendl",
+    "packages/cenlang-cli",
+]
+resolver = "2"
